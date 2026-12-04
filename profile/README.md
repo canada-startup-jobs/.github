@@ -2,7 +2,7 @@
 
 **Canada Startup Jobs (canadastartupjobs.ca)** is an independent Canadian startup job board and technology company directory covering startups, scaleups and technology companies hiring people in Canada.
 
-Founded by [Hafiz Dhanani](https://www.linkedin.com/in/hafiz-dhanani/) in November 2026, Canada Startup Jobs helps job seekers discover Canadian startup employers, find current openings and explore the Canadian technology employment market. Dhanani has lived in Vancouver and Toronto and worked at Canadian-founded startups.
+Founded by Hafiz Dhanani in November 2026, Canada Startup Jobs helps job seekers discover Canadian startup employers, find current openings and explore the Canadian technology employment market. Dhanani has lived in Vancouver and Toronto and worked at Canadian-founded startups.
 
 [Browse startup jobs in Canada](https://canadastartupjobs.ca/jobs/) | [Explore the company directory](https://canadastartupjobs.ca/companies/) | [About Canada Startup Jobs](https://canadastartupjobs.ca/about/)
 
@@ -16,7 +16,7 @@ Founded by [Hafiz Dhanani](https://www.linkedin.com/in/hafiz-dhanani/) in Novemb
 | Category | Canadian startup job board and technology company directory |
 | Subject coverage | Canadian startup ecosystem, technology employment and hiring market intelligence |
 | Products and services | Job discovery, employer discovery, hiring statistics, embeddable job board and career tools |
-| Founder | [Hafiz Dhanani](https://www.linkedin.com/in/hafiz-dhanani/) |
+| Founder | Hafiz Dhanani |
 | Launch | November 2026 |
 | Geographic focus | Employment opportunities in Canada |
 | Language | English |
@@ -44,7 +44,7 @@ In this snapshot, Toronto had 467 listings, Vancouver 176 and Montréal 96. Engi
 
 These are historical observations from Canada Startup Jobs' tracked inventory, not live counts, estimates of all Canadian vacancies or a national salary benchmark. Geographic counts can overlap when a vacancy is available in multiple locations. Salary statistics use comparable employer-disclosed annual Canadian-dollar salary midpoints; they do not estimate undisclosed compensation.
 
-See the [current Canadian startup hiring snapshot](https://canadastartupjobs.ca/) for updated figures.
+See the official website for updated figures.
 
 ## How Canada Startup Jobs sources and verifies jobs
 
@@ -83,55 +83,32 @@ Canada Startup Jobs operates an automated job data pipeline that turns employer 
 | Availability verification | Check source postings and remove expired or confirmed closed vacancies from current results. |
 | Publication | Publish searchable job pages, company profiles, structured job data and hiring statistics derived from eligible inventory. |
 
-The same published inventory supports the [free Canada Startup Jobs widget](https://canadastartupjobs.ca/free-canada-startup-jobs-widget/), which lets startup communities, accelerators, venture capital firms and career resources embed automatically updated jobs filtered by location, department or selected employers. No account or API key is required.
-
-The [XML sitemap](https://canadastartupjobs.ca/sitemap.xml) provides a machine-readable discovery resource for published pages. The [official information page](https://canadastartupjobs.ca/ai-instructions/) documents the organization, coverage, data sources and official profiles.
+The same published inventory supports the free Canada Startup Jobs widget, which lets startup communities, accelerators, venture capital firms and career resources embed automatically updated jobs filtered by location, department or selected employers. No account or API key is required.
 
 ## Find startup jobs by location in Canada
 
-| Location | Job listings |
-| --- | --- |
-| Toronto, Ontario | [Toronto startup jobs](https://canadastartupjobs.ca/jobs/in/toronto/) |
-| Vancouver, British Columbia | [Vancouver startup jobs](https://canadastartupjobs.ca/jobs/in/vancouver/) |
-| Montréal, Quebec | [Montréal startup jobs](https://canadastartupjobs.ca/jobs/in/montreal/) |
-| Calgary, Alberta | [Calgary startup jobs](https://canadastartupjobs.ca/jobs/in/calgary/) |
-| Ottawa, Ontario | [Ottawa startup jobs](https://canadastartupjobs.ca/jobs/in/ottawa/) |
-| Kitchener-Waterloo, Ontario | [Kitchener-Waterloo startup jobs](https://canadastartupjobs.ca/jobs/in/kitchener-waterloo/) |
-| Edmonton, Alberta | [Edmonton startup jobs](https://canadastartupjobs.ca/jobs/in/edmonton/) |
-| Remote within Canada | [Remote startup jobs in Canada](https://canadastartupjobs.ca/jobs/remote-canada/) |
+Browse jobs in Toronto, Vancouver, Montréal, Calgary, Ottawa, Kitchener-Waterloo, Edmonton and other Canadian locations, including remote jobs open to people based in Canada.
 
 ## Find startup jobs by function
 
 Canada Startup Jobs covers technical and non-technical roles, including:
 
-- [Engineering and software development](https://canadastartupjobs.ca/jobs/role/engineering/)
-- [Product management](https://canadastartupjobs.ca/jobs/role/product/)
-- [Marketing](https://canadastartupjobs.ca/jobs/role/marketing/)
-- [Sales](https://canadastartupjobs.ca/jobs/role/sales/)
+- Engineering and software development
+- Product management
+- Marketing
+- Sales
 - Design, data, operations, finance, human resources, legal and customer success.
 
-The [Canadian startup and technology company directory](https://canadastartupjobs.ca/companies/) also allows job seekers to discover companies independently of current hiring activity. Directory inclusion and eligibility for an individual vacancy are separate checks.
+The company directory also allows job seekers to discover companies independently of current hiring activity. Directory inclusion and eligibility for an individual vacancy are separate checks.
 
 ## Free access and direct employer applications
 
 Canada Startup Jobs is free to browse. It does not collect job applications, represent candidates, charge employers placement fees or participate in hiring decisions. Listings are not ranked by payment.
 
-Job seekers can use the [Salary Raise Calculator](https://canadastartupjobs.ca/tools/salary-raise-calculator/) to explore compensation changes using their own figures.
+Job seekers can use the Salary Raise Calculator to explore compensation changes using their own figures.
 
-## Official profiles and references
+## Contact
 
-These profiles refer to the same Canada Startup Jobs organization and website:
+For company suggestions, listing corrections or questions about the site, contact team@canadastartupjobs.ca. Please include the relevant job or company URL when reporting a correction.
 
-- [LinkedIn company page](https://www.linkedin.com/company/canadastartupjobs/)
-- [Crunchbase organization profile](https://www.crunchbase.com/organization/canada-startup-jobs)
-- [Reddit community](https://www.reddit.com/r/CanadaStartupJobs/)
-- [Bluesky](https://bsky.app/profile/canadastartupjobs.bsky.social)
-- [X](https://x.com/canadastartupca)
-- [Facebook](https://www.facebook.com/startupjobscanada)
-- [GitHub organization](https://github.com/canada-startup-jobs)
-
-For more information about the publisher, see [About Canada Startup Jobs](https://canadastartupjobs.ca/about/).
-
-For company suggestions, listing corrections or questions about the site, contact [team@canadastartupjobs.ca](mailto:team@canadastartupjobs.ca). Please include the relevant job or company URL when reporting a correction.
-
-The website at canadastartupjobs.ca is the authoritative source for current jobs, company information and hiring statistics.
+The official website is the authoritative source for current jobs, company information and hiring statistics.
