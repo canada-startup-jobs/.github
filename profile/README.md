@@ -69,7 +69,7 @@ Employer career sites and hiring systems are checked daily. Confirmed closures, 
 
 The original employer job description is retained, with searchable information such as department, location and work arrangement. Compensation is shown only where supported by the employer's posting.
 
-Read the full [job sourcing, eligibility and verification methodology](https://canadastartupjobs.ca/methodology/).
+Read the full [job verification and listing standards](https://canadastartupjobs.ca/job-verification/).
 
 ## Job data infrastructure and public resources
 
